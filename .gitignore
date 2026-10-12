@@ -24,3 +24,11 @@ dist-ssr
 *.sw?
 .env
 .env.*
+
+# Local environment configuration
+.env.local
+.env.*.local
+
+# Obsolete environment text files
+.env.txt
+src/.env.txt
