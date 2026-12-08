@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
 import axios from "axios";
-import schoolLogo from "./assets/didzdvariogimnazija.png";
 import AdminDashboard from "./AdminDashboard";
 import AuditLogs from "./AuditLogs";
 import Maintenance from "./Maintenance";
@@ -1380,11 +1379,6 @@ function LoginPage({ onLogin, onGoToRegister,onGoToForgotPassword, language, set
 
           <div className="relative">
             <div className="bg-white p-5 rounded-[2rem] inline-flex mb-8 shadow-xl border-4 border-yellow-300">
-  <img
-    src={schoolLogo}
-    alt="Šiaulių Didždvario gimnazija logo"
-    className="w-44 h-auto object-contain"
-  />
 </div>
 
 <h1 className="text-5xl leading-none font-black tracking-tight">
@@ -1601,11 +1595,6 @@ if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       <div className="bg-white w-full max-w-md p-8 md:p-12 rounded-[2.5rem] shadow-2xl border-4 border-white">
         <div className="text-center mb-8">
           <div className="bg-white p-4 rounded-[2rem] inline-flex mb-5 shadow-lg border-4 border-yellow-300">
-  <img
-    src={schoolLogo}
-    alt="Šiaulių Didždvario gimnazija logo"
-    className="w-36 h-auto object-contain"
-  />
 </div>
 
           <h1 className="text-5xl font-black text-slate-900">Register</h1>
